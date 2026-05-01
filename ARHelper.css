@@ -1,0 +1,56 @@
+.ar-container {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: black;
+}
+
+.camera {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  color: white;
+  background: rgba(0,0,0,0.3);
+}
+
+.card {
+  margin-top: 10px;
+  padding: 10px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+}
+
+.step {
+  padding: 6px 0;
+  font-size: 16px;
+}
+
+.location {
+  margin-top: 10px;
+  color: #00ffcc;
+}
+
+.stop-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 8px;
+}
+
+.loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  color: white;
+}
